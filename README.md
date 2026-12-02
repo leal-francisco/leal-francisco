@@ -66,8 +66,8 @@ Acredito que quem quer proteger um sistema precisa entender, antes, como ele fun
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| [**SmartPark**](https://github.com/chicomoedascoins/smartpark-python_mysql) | Sistema de controle de estacionamento: entradas e saídas, vagas, cobrança e faturamento, com os dados guardados no MySQL. Usa CRUD completo e consultas parametrizadas. | Python · MySQL |
-| [**Sites para negócios locais**](https://github.com/chicomoedascoins?tab=repositories) | Sites institucionais para estéticas automotivas, barbearia, imobiliária, engenharia e outros negócios. | Web |
+| [**SmartPark**](https://github.com/leal-francisco/smartpark-python_mysql) | Sistema de controle de estacionamento: entradas e saídas, vagas, cobrança e faturamento, com os dados guardados no MySQL. Usa CRUD completo e consultas parametrizadas. | Python · MySQL |
+| [**Sites para negócios locais**](https://github.com/leal-francisco?tab=repositories) | Sites institucionais para estéticas automotivas, barbearia, imobiliária, engenharia e outros negócios. | Web |
 
 ---
 
@@ -80,7 +80,7 @@ Acredito que quem quer proteger um sistema precisa entender, antes, como ele fun
 ### 📫 Contato
 
 <p>
-  <a href="https://github.com/chicomoedascoins"><img src="https://img.shields.io/badge/GitHub-chicomoedascoins-181717?style=for-the-badge&logo=github" /></a>
+  <a href="https://github.com/leal-francisco"><img src="https://img.shields.io/badge/GitHub-leal--francisco-181717?style=for-the-badge&logo=github" /></a>
 </p>
 
 <p align="center"><i>"Para defender, é preciso entender como se ataca." 🔐</i></p>
